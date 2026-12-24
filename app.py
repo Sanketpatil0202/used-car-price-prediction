@@ -8,7 +8,7 @@ st.set_page_config(
     
 )
 
-st.title("🚗 Used Car Price Estimator")
+st.title("🚗 AI-Powered Car Price Estimator")
 st.caption("Estimate a vehicle's historical selling price using machine learning.")
 st.divider()
 
