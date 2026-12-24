@@ -9,6 +9,7 @@ st.set_page_config(
 )
 
 st.title("🚗 AI-Powered Car Price Estimator")
+st.info("Powered by Random Forest and FastAPI")
 st.caption("Estimate a vehicle's historical selling price using machine learning.")
 st.divider()
 
